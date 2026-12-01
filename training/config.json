@@ -1,0 +1,2 @@
+{"sample_rate": 24000, "hop": 256, "n_fft": 1024, "n_mels": 80, "f0_min": 50.0, "f0_max": 600.0,
+ "speakers": ["female"], "vocab_size": 118, "stress_levels": 6}

@@ -1,0 +1,8 @@
+tiny-voca (https://github.com/n4ze3m/tiny-voca), commit 789f433, Apache-2.0 (LICENSE in this directory).
+Copied: src/tiny_voca/config.py and src/tiny_voca/model.py (the model and its configuration; inference only).
+Changes (marked "tiny-voca-chinese" in the files):
+- the phoneme inventory is imported from tiny_voca_chinese.symbols (Mandarin initials and finals) instead of the
+  English front end;
+- config.py: new field stress_levels (the parallel per-token feature carries the tone: 6 levels);
+- model.py: the stress embedding is sized by stress_levels; TinyVoca() builds its default Config lazily;
+- UtteranceTooLong moved from model.py to config.py, so that it can be imported without PyTorch.

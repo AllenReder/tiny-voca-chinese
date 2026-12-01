@@ -1,0 +1,12 @@
+# Data preparation, training and evaluation (the versions used for the released model).
+torch==2.8.0
+torchaudio==2.8.0
+librosa
+qwen-tts==0.1.1
+transformers==4.57.3
+accelerate==1.12.0
+funasr
+modelscope
+jiwer==3.0.4
+zhon
+zhconv

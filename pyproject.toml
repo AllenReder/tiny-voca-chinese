@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiny-voca-chinese"
+version = "0.1.0"
+description = "A 4.5M-parameter fixed-voice Mandarin text-to-speech model that runs on a CPU"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy",
+    "soundfile",
+    # readings and word segmentation change between releases; these are the versions the model was evaluated with
+    "pypinyin==0.55.0",
+    "jieba==0.42.1",
+]
+
+[project.scripts]
+tiny-voca-chinese = "tiny_voca_chinese.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["tiny_voca_chinese*"]
+
+[tool.setuptools.package-data]
+tiny_voca_chinese = ["data/*.txt"]
+"tiny_voca_chinese._vendor.tiny_voca" = ["LICENSE", "SOURCE"]
+"tiny_voca_chinese._vendor.paddlespeech" = ["LICENSE", "SOURCE"]

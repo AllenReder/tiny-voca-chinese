@@ -1,0 +1,3 @@
+PaddleSpeech (https://github.com/PaddlePaddle/PaddleSpeech), commit 6b25a400008d393f9c3af837b3c692b17f29ee1a,
+Apache-2.0 (LICENSE in this directory). Copied from paddlespeech/t2s/frontend/: tone_sandhi.py and zh_normalization/
+(text normalisation). Changes: zh_normalization/__init__.py uses a relative import; empty __init__.py added.
